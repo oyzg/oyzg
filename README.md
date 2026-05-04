@@ -1,4 +1,4 @@
-[![Header](https://raw.githubusercontent.com/oyzg/oyzg/main/readme_header.png "Header")](https://oyzg.github.io/)
+[![Header](readme_header.png "Header")](https://oyzg.github.io/)
 
 # Hi, I'm oyzg
 
@@ -29,12 +29,3 @@ My current work centers on backend systems, agent development, and practical AI 
 - GitHub: [github.com/oyzg](https://github.com/oyzg)
 - Blog: [oyzg.github.io](https://oyzg.github.io)
 - Email: [oyzg152@gmail.com](mailto:oyzg152@gmail.com)
-
-## GitHub Stats
-
-<a href="https://github.com/oyzg">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oyzg&hide=html,tex&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=5" />
-</a>
-<a href="https://github.com/oyzg">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=oyzg&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="oyzg's GitHub Stats" />
-</a>
