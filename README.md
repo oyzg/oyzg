@@ -29,3 +29,10 @@ My current work centers on backend systems, agent development, and practical AI 
 - GitHub: [github.com/oyzg](https://github.com/oyzg)
 - Blog: [oyzg.github.io](https://oyzg.github.io)
 - Email: [oyzg152@gmail.com](mailto:oyzg152@gmail.com)
+
+## GitHub Stats
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oyzg&theme=github_dark)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oyzg&theme=github_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oyzg&theme=github_dark)
